@@ -1,0 +1,27 @@
+# C++ / CMake build artifacts
+backend/build/
+build/
+cmake-build-*/
+out/
+.vs/
+*.exe
+*.obj
+*.o
+*.out
+
+# Frontend / Node.js
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+dist-ssr/
+*.local
+
+# Environment variables (keep .env.example)
+.env
+frontend/.env
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
